@@ -1,0 +1,28 @@
+{
+  "request_id": "eebdc7e4-e099-40b7-be5a-afcb53dc80f4",
+  "model_version": "qwen3.6-27b",
+  "input_chars": 19,
+  "events": [
+    {
+      "step": 1,
+      "kind": "model",
+      "name": "router",
+      "elapsed_ms": 911.257,
+      "input_tokens": 205,
+      "output_tokens": 59
+    }
+  ],
+  "result": {
+    "request_id": "eebdc7e4-e099-40b7-be5a-afcb53dc80f4",
+    "intent": "limit",
+    "confidence": 0.0,
+    "status": "limit_reached",
+    "model_version": "qwen3.6-27b",
+    "latency_ms": 911.329,
+    "steps": 1,
+    "source": null,
+    "input_tokens": 205,
+    "output_tokens": 59,
+    "tool_calls": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "request_id": "ca1172a8-7d22-43a5-a29e-8815313b1e7a",
+  "mode": "candidate",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "candidate"
+    }
+  ],
+  "result": {
+    "request_id": "ca1172a8-7d22-43a5-a29e-8815313b1e7a",
+    "intent": "fallback",
+    "confidence": 0.6054,
+    "status": "unsupported",
+    "model_version": "candidate-v1",
+    "latency_ms": 0.139,
+    "steps": 1,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "request_id": "85a1e8fb-2caf-431d-bed4-ee08a56848b2",
+  "mode": "baseline",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "baseline"
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "name": "search_documents",
+      "status": "ok"
+    }
+  ],
+  "result": {
+    "request_id": "85a1e8fb-2caf-431d-bed4-ee08a56848b2",
+    "intent": "course_info",
+    "confidence": 0.6,
+    "status": "ok",
+    "model_version": "baseline-v1",
+    "latency_ms": 15.608,
+    "steps": 2,
+    "source": "courses.md",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": [
+      "search_documents"
+    ]
+  }
+}

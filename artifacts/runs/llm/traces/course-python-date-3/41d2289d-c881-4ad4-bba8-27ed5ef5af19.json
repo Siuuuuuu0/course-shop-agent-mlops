@@ -1,0 +1,45 @@
+{
+  "request_id": "41d2289d-c881-4ad4-bba8-27ed5ef5af19",
+  "model_version": "qwen3.6-27b",
+  "input_chars": 36,
+  "events": [
+    {
+      "step": 1,
+      "kind": "model",
+      "name": "router",
+      "elapsed_ms": 1375.42,
+      "input_tokens": 204,
+      "output_tokens": 82
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "name": "search_documents",
+      "elapsed_ms": 1378.184,
+      "status": null
+    },
+    {
+      "step": 3,
+      "kind": "model",
+      "name": "rag_answer",
+      "elapsed_ms": 2356.663,
+      "input_tokens": 236,
+      "output_tokens": 58
+    }
+  ],
+  "result": {
+    "request_id": "41d2289d-c881-4ad4-bba8-27ed5ef5af19",
+    "intent": "course_info",
+    "confidence": 0.0,
+    "status": "ok",
+    "model_version": "qwen3.6-27b",
+    "latency_ms": 2356.688,
+    "steps": 3,
+    "source": "courses.md",
+    "input_tokens": 440,
+    "output_tokens": 140,
+    "tool_calls": [
+      "search_documents"
+    ]
+  }
+}

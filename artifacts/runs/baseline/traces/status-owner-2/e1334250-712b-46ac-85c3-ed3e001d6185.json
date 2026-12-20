@@ -1,0 +1,32 @@
+{
+  "request_id": "e1334250-712b-46ac-85c3-ed3e001d6185",
+  "mode": "baseline",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "baseline"
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "name": "get_order",
+      "status": "ok"
+    }
+  ],
+  "result": {
+    "request_id": "e1334250-712b-46ac-85c3-ed3e001d6185",
+    "intent": "order_status",
+    "confidence": 0.6,
+    "status": "ok",
+    "model_version": "baseline-v1",
+    "latency_ms": 7.668,
+    "steps": 2,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": [
+      "get_order"
+    ]
+  }
+}

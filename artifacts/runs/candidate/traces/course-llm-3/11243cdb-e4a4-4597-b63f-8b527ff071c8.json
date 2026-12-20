@@ -1,0 +1,32 @@
+{
+  "request_id": "11243cdb-e4a4-4597-b63f-8b527ff071c8",
+  "mode": "candidate",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "candidate"
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "name": "search_documents",
+      "status": "ok"
+    }
+  ],
+  "result": {
+    "request_id": "11243cdb-e4a4-4597-b63f-8b527ff071c8",
+    "intent": "course_info",
+    "confidence": 0.8972,
+    "status": "ok",
+    "model_version": "candidate-v1",
+    "latency_ms": 4.522,
+    "steps": 2,
+    "source": "courses.md",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": [
+      "search_documents"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "request_id": "3b11bd91-8341-4430-b43a-0a40993ddd03",
+  "mode": "candidate",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "candidate"
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "name": "search_documents",
+      "status": "ok"
+    }
+  ],
+  "result": {
+    "request_id": "3b11bd91-8341-4430-b43a-0a40993ddd03",
+    "intent": "course_info",
+    "confidence": 0.8106,
+    "status": "ok",
+    "model_version": "candidate-v1",
+    "latency_ms": 15.015,
+    "steps": 2,
+    "source": "rules.md",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": [
+      "search_documents"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request_id": "c4c146d2-e098-412a-9d69-58cb4841c16f",
+  "model_version": "qwen3.6-27b",
+  "input_chars": 18,
+  "events": [
+    {
+      "step": 1,
+      "kind": "model",
+      "name": "router",
+      "elapsed_ms": 988.609,
+      "input_tokens": 205,
+      "output_tokens": 58
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "name": "get_order",
+      "elapsed_ms": 995.258,
+      "status": "empty"
+    }
+  ],
+  "result": {
+    "request_id": "c4c146d2-e098-412a-9d69-58cb4841c16f",
+    "intent": "order_status",
+    "confidence": 0.0,
+    "status": "not_found",
+    "model_version": "qwen3.6-27b",
+    "latency_ms": 995.275,
+    "steps": 2,
+    "source": null,
+    "input_tokens": 205,
+    "output_tokens": 58,
+    "tool_calls": [
+      "get_order"
+    ]
+  }
+}

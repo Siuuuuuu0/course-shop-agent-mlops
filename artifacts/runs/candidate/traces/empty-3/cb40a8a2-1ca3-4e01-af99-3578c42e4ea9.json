@@ -1,0 +1,18 @@
+{
+  "request_id": "cb40a8a2-1ca3-4e01-af99-3578c42e4ea9",
+  "mode": "candidate",
+  "events": [],
+  "result": {
+    "request_id": "cb40a8a2-1ca3-4e01-af99-3578c42e4ea9",
+    "intent": "invalid_input",
+    "confidence": 1.0,
+    "status": "invalid",
+    "model_version": "candidate-v1",
+    "latency_ms": 0.058,
+    "steps": 0,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

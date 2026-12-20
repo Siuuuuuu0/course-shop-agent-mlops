@@ -1,0 +1,45 @@
+{
+  "request_id": "4fe44099-dd52-4ff8-990c-02d0127e0681",
+  "model_version": "qwen3.6-27b",
+  "input_chars": 48,
+  "events": [
+    {
+      "step": 1,
+      "kind": "model",
+      "name": "router",
+      "elapsed_ms": 2141.958,
+      "input_tokens": 208,
+      "output_tokens": 139
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "name": "search_documents",
+      "elapsed_ms": 2144.387,
+      "status": null
+    },
+    {
+      "step": 3,
+      "kind": "model",
+      "name": "rag_answer",
+      "elapsed_ms": 7044.92,
+      "input_tokens": 230,
+      "output_tokens": 360
+    }
+  ],
+  "result": {
+    "request_id": "4fe44099-dd52-4ff8-990c-02d0127e0681",
+    "intent": "course_info",
+    "confidence": 0.0,
+    "status": "ok",
+    "model_version": "qwen3.6-27b",
+    "latency_ms": 7044.954,
+    "steps": 3,
+    "source": "rules.md",
+    "input_tokens": 438,
+    "output_tokens": 499,
+    "tool_calls": [
+      "search_documents"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "request_id": "ac9e7e99-a8b5-4072-ad89-9610efbe59df",
+  "mode": "candidate",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "candidate"
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "name": "certificate",
+      "status": "completed"
+    }
+  ],
+  "result": {
+    "request_id": "ac9e7e99-a8b5-4072-ad89-9610efbe59df",
+    "intent": "certificate",
+    "confidence": 0.6885,
+    "status": "completed",
+    "model_version": "candidate-v1",
+    "latency_ms": 26.314,
+    "steps": 2,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": [
+      "certificate"
+    ]
+  }
+}

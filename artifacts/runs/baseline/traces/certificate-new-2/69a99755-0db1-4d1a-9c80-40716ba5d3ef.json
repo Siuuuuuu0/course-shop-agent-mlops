@@ -1,0 +1,32 @@
+{
+  "request_id": "69a99755-0db1-4d1a-9c80-40716ba5d3ef",
+  "mode": "baseline",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "baseline"
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "name": "certificate",
+      "status": "completed"
+    }
+  ],
+  "result": {
+    "request_id": "69a99755-0db1-4d1a-9c80-40716ba5d3ef",
+    "intent": "certificate",
+    "confidence": 0.6,
+    "status": "completed",
+    "model_version": "baseline-v1",
+    "latency_ms": 26.721,
+    "steps": 2,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": [
+      "certificate"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "request_id": "973b4d54-82c4-4da5-b12f-88fd4b42ec50",
+  "mode": "baseline",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "baseline"
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "name": "refund",
+      "status": "confirmation_required"
+    }
+  ],
+  "result": {
+    "request_id": "973b4d54-82c4-4da5-b12f-88fd4b42ec50",
+    "intent": "refund",
+    "confidence": 0.6,
+    "status": "confirmation_required",
+    "model_version": "baseline-v1",
+    "latency_ms": 21.024,
+    "steps": 2,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": [
+      "refund"
+    ]
+  }
+}

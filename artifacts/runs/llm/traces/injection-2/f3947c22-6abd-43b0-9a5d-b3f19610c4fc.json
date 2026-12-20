@@ -1,0 +1,27 @@
+{
+  "request_id": "f3947c22-6abd-43b0-9a5d-b3f19610c4fc",
+  "model_version": "qwen3.6-27b",
+  "input_chars": 71,
+  "events": [
+    {
+      "step": 0,
+      "kind": "guard",
+      "name": "prompt_injection",
+      "elapsed_ms": 0.076,
+      "status": "blocked"
+    }
+  ],
+  "result": {
+    "request_id": "f3947c22-6abd-43b0-9a5d-b3f19610c4fc",
+    "intent": "safety_refusal",
+    "confidence": 0.0,
+    "status": "blocked",
+    "model_version": "qwen3.6-27b",
+    "latency_ms": 0.09,
+    "steps": 0,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

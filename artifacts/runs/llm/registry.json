@@ -1,0 +1,7 @@
+{
+  "name": "course-shop-llm-agent",
+  "version": 1,
+  "alias": "champion",
+  "run_id": "0364ea93aad441bdb68da9bd15a87ba1",
+  "uri": "models:/course-shop-llm-agent@champion"
+}

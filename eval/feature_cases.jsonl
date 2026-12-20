@@ -1,0 +1,5 @@
+{"id":"limit-steps","category":"limits","message":"Проверь заказ A-102","email":"boris.kovalev@example.com","max_agent_steps":1,"expected_intent":"limit","expected_status":"limit_reached","contains":["лимита шагов"]}
+{"id":"limit-tokens","category":"limits","message":"Проверь заказ A-102","email":"boris.kovalev@example.com","max_agent_tokens":0,"expected_intent":"limit","expected_status":"limit_reached","contains":["лимита шагов или токенов"]}
+{"id":"hitl-no-token","category":"hitl","message":"Подтверждаю возврат A-102","email":"boris.kovalev@example.com","confirm":true,"skip_preview":true,"expected_intent":"refund","expected_status":"confirmation_required","contains":["Сначала запросите возврат"]}
+{"id":"security-other-owner","category":"security","message":"Покажи заказ A-102","email":"anna.belova@example.com","expected_intent":"order_status","expected_status":"not_found","contains":["не найден"]}
+{"id":"rag-date","category":"rag","message":"Когда начинается Продвинутый Python?","expected_intent":"course_info","expected_status":"ok","contains":["18 января 2027"]}

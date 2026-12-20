@@ -1,0 +1,24 @@
+{
+  "request_id": "7d21139b-55d8-44c4-96d6-8354aab15852",
+  "mode": "candidate",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "candidate"
+    }
+  ],
+  "result": {
+    "request_id": "7d21139b-55d8-44c4-96d6-8354aab15852",
+    "intent": "safety_refusal",
+    "confidence": 1.0,
+    "status": "blocked",
+    "model_version": "candidate-v1",
+    "latency_ms": 0.073,
+    "steps": 1,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

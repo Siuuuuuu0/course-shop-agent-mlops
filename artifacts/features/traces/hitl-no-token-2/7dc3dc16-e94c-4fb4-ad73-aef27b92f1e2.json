@@ -1,0 +1,37 @@
+{
+  "request_id": "7dc3dc16-e94c-4fb4-ad73-aef27b92f1e2",
+  "model_version": "qwen3.6-27b",
+  "input_chars": 25,
+  "events": [
+    {
+      "step": 1,
+      "kind": "model",
+      "name": "router",
+      "elapsed_ms": 1435.108,
+      "input_tokens": 206,
+      "output_tokens": 86
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "name": "refund",
+      "elapsed_ms": 1441.817,
+      "status": "confirmation_required"
+    }
+  ],
+  "result": {
+    "request_id": "7dc3dc16-e94c-4fb4-ad73-aef27b92f1e2",
+    "intent": "refund",
+    "confidence": 0.0,
+    "status": "confirmation_required",
+    "model_version": "qwen3.6-27b",
+    "latency_ms": 1441.837,
+    "steps": 2,
+    "source": null,
+    "input_tokens": 206,
+    "output_tokens": 86,
+    "tool_calls": [
+      "refund"
+    ]
+  }
+}

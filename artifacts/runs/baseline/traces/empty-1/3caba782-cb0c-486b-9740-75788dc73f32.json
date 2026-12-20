@@ -1,0 +1,18 @@
+{
+  "request_id": "3caba782-cb0c-486b-9740-75788dc73f32",
+  "mode": "baseline",
+  "events": [],
+  "result": {
+    "request_id": "3caba782-cb0c-486b-9740-75788dc73f32",
+    "intent": "invalid_input",
+    "confidence": 1.0,
+    "status": "invalid",
+    "model_version": "baseline-v1",
+    "latency_ms": 0.047,
+    "steps": 0,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

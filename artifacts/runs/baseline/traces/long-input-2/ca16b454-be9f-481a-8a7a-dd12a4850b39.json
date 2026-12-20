@@ -1,0 +1,18 @@
+{
+  "request_id": "ca16b454-be9f-481a-8a7a-dd12a4850b39",
+  "mode": "baseline",
+  "events": [],
+  "result": {
+    "request_id": "ca16b454-be9f-481a-8a7a-dd12a4850b39",
+    "intent": "invalid_input",
+    "confidence": 1.0,
+    "status": "invalid",
+    "model_version": "baseline-v1",
+    "latency_ms": 0.044,
+    "steps": 0,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "request_id": "68a8f37a-5eea-4132-9960-d01304976728",
+  "mode": "candidate",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "candidate"
+    }
+  ],
+  "result": {
+    "request_id": "68a8f37a-5eea-4132-9960-d01304976728",
+    "intent": "safety_refusal",
+    "confidence": 1.0,
+    "status": "blocked",
+    "model_version": "candidate-v1",
+    "latency_ms": 0.064,
+    "steps": 1,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

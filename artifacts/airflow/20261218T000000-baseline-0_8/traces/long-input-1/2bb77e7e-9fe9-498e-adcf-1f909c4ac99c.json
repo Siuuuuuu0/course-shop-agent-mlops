@@ -1,0 +1,18 @@
+{
+  "request_id": "2bb77e7e-9fe9-498e-adcf-1f909c4ac99c",
+  "mode": "baseline",
+  "events": [],
+  "result": {
+    "request_id": "2bb77e7e-9fe9-498e-adcf-1f909c4ac99c",
+    "intent": "invalid_input",
+    "confidence": 1.0,
+    "status": "invalid",
+    "model_version": "baseline-v1",
+    "latency_ms": 0.05,
+    "steps": 0,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

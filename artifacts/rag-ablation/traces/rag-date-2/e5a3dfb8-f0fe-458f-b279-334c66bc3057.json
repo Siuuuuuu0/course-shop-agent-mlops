@@ -1,0 +1,37 @@
+{
+  "request_id": "e5a3dfb8-f0fe-458f-b279-334c66bc3057",
+  "model_version": "qwen3.6-27b",
+  "input_chars": 36,
+  "events": [
+    {
+      "step": 1,
+      "kind": "model",
+      "name": "router",
+      "elapsed_ms": 1374.191,
+      "input_tokens": 204,
+      "output_tokens": 82
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "name": "rag_disabled",
+      "elapsed_ms": 1374.259,
+      "status": "empty"
+    }
+  ],
+  "result": {
+    "request_id": "e5a3dfb8-f0fe-458f-b279-334c66bc3057",
+    "intent": "course_info",
+    "confidence": 0.0,
+    "status": "unsupported",
+    "model_version": "qwen3.6-27b",
+    "latency_ms": 1374.265,
+    "steps": 2,
+    "source": null,
+    "input_tokens": 204,
+    "output_tokens": 82,
+    "tool_calls": [
+      "rag_disabled"
+    ]
+  }
+}

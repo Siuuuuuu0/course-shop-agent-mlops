@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+data/shop.db
+data/*.db
+mlruns/
+airflow.db
+airflow.cfg
+logs/
+submissions/
+

@@ -1,0 +1,18 @@
+{
+  "request_id": "ccd8ed17-cbb7-41cf-8b89-9f678df5f468",
+  "mode": "candidate",
+  "events": [],
+  "result": {
+    "request_id": "ccd8ed17-cbb7-41cf-8b89-9f678df5f468",
+    "intent": "invalid_input",
+    "confidence": 1.0,
+    "status": "invalid",
+    "model_version": "candidate-v1",
+    "latency_ms": 0.071,
+    "steps": 0,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

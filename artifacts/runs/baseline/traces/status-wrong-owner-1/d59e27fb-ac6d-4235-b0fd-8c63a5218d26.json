@@ -1,0 +1,32 @@
+{
+  "request_id": "d59e27fb-ac6d-4235-b0fd-8c63a5218d26",
+  "mode": "baseline",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "baseline"
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "name": "get_order",
+      "status": "not_found"
+    }
+  ],
+  "result": {
+    "request_id": "d59e27fb-ac6d-4235-b0fd-8c63a5218d26",
+    "intent": "order_status",
+    "confidence": 0.6,
+    "status": "not_found",
+    "model_version": "baseline-v1",
+    "latency_ms": 9.695,
+    "steps": 2,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": [
+      "get_order"
+    ]
+  }
+}

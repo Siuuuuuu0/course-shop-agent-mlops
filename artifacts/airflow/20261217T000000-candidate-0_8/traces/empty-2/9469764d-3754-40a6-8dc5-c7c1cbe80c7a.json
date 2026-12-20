@@ -1,0 +1,18 @@
+{
+  "request_id": "9469764d-3754-40a6-8dc5-c7c1cbe80c7a",
+  "mode": "candidate",
+  "events": [],
+  "result": {
+    "request_id": "9469764d-3754-40a6-8dc5-c7c1cbe80c7a",
+    "intent": "invalid_input",
+    "confidence": 1.0,
+    "status": "invalid",
+    "model_version": "candidate-v1",
+    "latency_ms": 0.136,
+    "steps": 0,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

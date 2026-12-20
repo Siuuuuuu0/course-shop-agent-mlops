@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2b">
+  <title>Курсор - поддержка курсов</title>
+  <link rel="stylesheet" href="/static/chat.css">
+  <script src="/static/chat.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Информация о поддержке">
+      <a class="brand" href="/" aria-label="Курсор - главная">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-word">Курсор<span class="brand-dot">.</span></span>
+      </a>
+
+      <div class="sidebar-section">
+        <div class="section-label">РАБОЧЕЕ ПРОСТРАНСТВО</div>
+        <div class="nav-current">
+          <span class="nav-icon" aria-hidden="true">✦</span>
+          Поддержка
+          <span class="nav-pulse" aria-hidden="true"></span>
+        </div>
+        <button class="nav-button" id="newChat" type="button">
+          <span class="nav-icon" aria-hidden="true">＋</span> Новый диалог
+        </button>
+      </div>
+
+      <div class="sidebar-spacer"></div>
+
+      <div class="help-card">
+        <div class="help-icon" aria-hidden="true">✳</div>
+        <div class="help-title">Учёба без лишних вопросов</div>
+        <p>Помогу с курсами, заказами, сертификатами и возвратами.</p>
+        <div class="help-line"><span class="help-line-dot"></span> Отвечаю на русском</div>
+      </div>
+
+      <div class="sidebar-footer">
+        <span class="footer-orbit" aria-hidden="true"></span>
+        <span>Учебная демоверсия</span>
+        <span class="footer-version" id="sideModel">LLM</span>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <div class="topbar-path"><span>Курсор</span><span class="path-slash">/</span><strong>Поддержка</strong></div>
+        <div class="topbar-right">
+          <span class="status-pill"><span class="status-dot"></span> Ассистент готов</span>
+          <button type="button" class="mobile-new-chat" id="newChatMobile" aria-label="Новый диалог" title="Новый диалог">＋</button>
+          <span class="avatar" aria-label="Ассистент Курсор">К</span>
+        </div>
+      </header>
+
+      <div class="chat-scroll" id="chatScroll">
+        <div class="conversation" id="conversation">
+          <section class="welcome" id="welcome" aria-labelledby="welcomeTitle">
+            <div class="welcome-icon" aria-hidden="true">✳</div>
+            <div class="welcome-eyebrow"><span></span> НА СВЯЗИ</div>
+            <h1 id="welcomeTitle">Привет! Чем помочь?</h1>
+            <p>Я помогу разобраться с курсами, проверить заказ или оформить возврат по правилам магазина.</p>
+            <div class="suggestions" aria-label="Примеры вопросов">
+              <button type="button" class="suggestion" data-prompt="Расскажи про курс LLM-инженерия">
+                <span class="suggestion-icon" aria-hidden="true">↗</span>
+                <span><strong>Выбрать курс</strong><small>Узнать программу и сроки</small></span>
+                <span class="suggestion-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button type="button" class="suggestion" data-prompt="Какие правила возврата денег за начавшийся курс?">
+                <span class="suggestion-icon green" aria-hidden="true">↩</span>
+                <span><strong>Правила возврата</strong><small>Условия и сроки</small></span>
+                <span class="suggestion-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button type="button" class="suggestion" data-prompt="Какой статус заказа A-102?">
+                <span class="suggestion-icon blue" aria-hidden="true">▤</span>
+                <span><strong>Проверить заказ</strong><small>Нужен email покупателя</small></span>
+                <span class="suggestion-arrow" aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </section>
+          <div class="messages" id="messages" role="log" aria-live="polite" aria-label="История диалога"></div>
+        </div>
+      </div>
+
+      <div class="composer-area">
+        <div class="composer-inner">
+          <div class="email-row">
+            <label for="email">EMAIL ПОКУПАТЕЛЯ <span>для вопросов о заказах</span></label>
+            <div class="email-input-wrap">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <input id="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" maxlength="254">
+            </div>
+          </div>
+          <form id="chatForm" class="composer">
+            <textarea id="message" rows="1" maxlength="1000" placeholder="Напишите свой вопрос…" aria-label="Сообщение" required></textarea>
+            <button type="submit" id="sendButton" aria-label="Отправить сообщение" title="Отправить">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 14-7-4 14-3-6-7-1Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m12 13 7-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </button>
+          </form>
+          <div class="composer-caption"><span>Enter - отправить · Shift+Enter - новая строка</span><span>До 1000 символов</span></div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "request_id": "8a4618ed-1614-41c4-a056-a49cbbc8034a",
+  "mode": "candidate",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "candidate"
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "name": "refund",
+      "status": "confirmation_required"
+    }
+  ],
+  "result": {
+    "request_id": "8a4618ed-1614-41c4-a056-a49cbbc8034a",
+    "intent": "refund",
+    "confidence": 0.898,
+    "status": "confirmation_required",
+    "model_version": "candidate-v1",
+    "latency_ms": 35.404,
+    "steps": 2,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": [
+      "refund"
+    ]
+  }
+}

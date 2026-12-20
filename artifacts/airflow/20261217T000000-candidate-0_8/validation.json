@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "metric": "success_rate",
+  "value": 1.0,
+  "threshold": 0.8
+}

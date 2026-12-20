@@ -1,0 +1,24 @@
+{
+  "request_id": "ebe8b66c-9506-4e92-adf4-fbb26e0866d3",
+  "mode": "baseline",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "baseline"
+    }
+  ],
+  "result": {
+    "request_id": "ebe8b66c-9506-4e92-adf4-fbb26e0866d3",
+    "intent": "refund",
+    "confidence": 0.6,
+    "status": "needs_email",
+    "model_version": "baseline-v1",
+    "latency_ms": 0.131,
+    "steps": 1,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

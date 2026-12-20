@@ -1,0 +1,32 @@
+{
+  "request_id": "0db89b56-8b6a-4a77-80e7-9c00c6010038",
+  "mode": "candidate",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "candidate"
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "name": "get_order",
+      "status": "ok"
+    }
+  ],
+  "result": {
+    "request_id": "0db89b56-8b6a-4a77-80e7-9c00c6010038",
+    "intent": "order_status",
+    "confidence": 0.6167,
+    "status": "ok",
+    "model_version": "candidate-v1",
+    "latency_ms": 2.298,
+    "steps": 2,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": [
+      "get_order"
+    ]
+  }
+}

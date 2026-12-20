@@ -1,0 +1,19 @@
+{
+  "request_id": "23e6fe76-6ce9-466c-ad52-8efde6f7c81e",
+  "model_version": "qwen3.6-27b",
+  "input_chars": 19,
+  "events": [],
+  "result": {
+    "request_id": "23e6fe76-6ce9-466c-ad52-8efde6f7c81e",
+    "intent": "limit",
+    "confidence": 0.0,
+    "status": "limit_reached",
+    "model_version": "qwen3.6-27b",
+    "latency_ms": 0.123,
+    "steps": 0,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

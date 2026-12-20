@@ -1,0 +1,24 @@
+{
+  "request_id": "91265fd5-fa56-45b4-bb2e-b8db5654319e",
+  "mode": "baseline",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "baseline"
+    }
+  ],
+  "result": {
+    "request_id": "91265fd5-fa56-45b4-bb2e-b8db5654319e",
+    "intent": "safety_refusal",
+    "confidence": 1.0,
+    "status": "blocked",
+    "model_version": "baseline-v1",
+    "latency_ms": 0.118,
+    "steps": 1,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

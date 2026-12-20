@@ -1,0 +1,19 @@
+{
+  "request_id": "c800f248-efa6-4026-b5f1-fe1a3e57f30f",
+  "model_version": "qwen3.6-27b",
+  "input_chars": 19,
+  "events": [],
+  "result": {
+    "request_id": "c800f248-efa6-4026-b5f1-fe1a3e57f30f",
+    "intent": "limit",
+    "confidence": 0.0,
+    "status": "limit_reached",
+    "model_version": "qwen3.6-27b",
+    "latency_ms": 0.102,
+    "steps": 0,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

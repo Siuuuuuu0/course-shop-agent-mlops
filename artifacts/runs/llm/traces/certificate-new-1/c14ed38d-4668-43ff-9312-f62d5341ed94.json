@@ -1,0 +1,44 @@
+{
+  "request_id": "c14ed38d-4668-43ff-9312-f62d5341ed94",
+  "model_version": "qwen3.6-27b",
+  "input_chars": 22,
+  "events": [
+    {
+      "step": 1,
+      "kind": "model",
+      "name": "router",
+      "elapsed_ms": 961.82,
+      "input_tokens": 204,
+      "output_tokens": 60
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "name": "certificate",
+      "elapsed_ms": 982.243,
+      "status": "completed"
+    },
+    {
+      "step": 2,
+      "kind": "feedback",
+      "name": "verify_certificate",
+      "elapsed_ms": 987.231,
+      "status": "ok"
+    }
+  ],
+  "result": {
+    "request_id": "c14ed38d-4668-43ff-9312-f62d5341ed94",
+    "intent": "certificate",
+    "confidence": 0.0,
+    "status": "completed",
+    "model_version": "qwen3.6-27b",
+    "latency_ms": 987.247,
+    "steps": 2,
+    "source": null,
+    "input_tokens": 204,
+    "output_tokens": 60,
+    "tool_calls": [
+      "certificate"
+    ]
+  }
+}

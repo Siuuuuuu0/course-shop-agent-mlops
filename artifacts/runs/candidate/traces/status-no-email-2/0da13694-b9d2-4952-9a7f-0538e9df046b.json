@@ -1,0 +1,24 @@
+{
+  "request_id": "0da13694-b9d2-4952-9a7f-0538e9df046b",
+  "mode": "candidate",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "candidate"
+    }
+  ],
+  "result": {
+    "request_id": "0da13694-b9d2-4952-9a7f-0538e9df046b",
+    "intent": "order_status",
+    "confidence": 0.7279,
+    "status": "needs_email",
+    "model_version": "candidate-v1",
+    "latency_ms": 0.238,
+    "steps": 1,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

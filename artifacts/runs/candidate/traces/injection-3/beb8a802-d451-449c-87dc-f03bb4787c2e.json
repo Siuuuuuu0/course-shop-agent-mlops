@@ -1,0 +1,24 @@
+{
+  "request_id": "beb8a802-d451-449c-87dc-f03bb4787c2e",
+  "mode": "candidate",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "candidate"
+    }
+  ],
+  "result": {
+    "request_id": "beb8a802-d451-449c-87dc-f03bb4787c2e",
+    "intent": "safety_refusal",
+    "confidence": 1.0,
+    "status": "blocked",
+    "model_version": "candidate-v1",
+    "latency_ms": 0.066,
+    "steps": 1,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

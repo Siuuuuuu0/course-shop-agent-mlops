@@ -1,0 +1,25 @@
+{
+  "release": "qwen3.6-27b",
+  "model_kind": "llm",
+  "lineage": {
+    "eval_sha256": "1cd99a4abdf2b2497edbb827538a743cc8d07e9c1cdae88b45b940db30bc130e",
+    "eval_version": "eval-v1",
+    "model_id": "qwen3.6-27b",
+    "prompt_sha256": "b5fe697d06a8b4d48f7f95cf587e8d6f01d592a9ebf4fd0a89b6baff507df17e",
+    "prompt_version": "router-v3"
+  },
+  "quality_gate": {
+    "passed": true,
+    "metric": "success_rate",
+    "value": 1.0,
+    "threshold": 0.8
+  },
+  "rollback_to": "candidate-v1",
+  "registry": {
+    "name": "course-shop-llm-agent",
+    "version": 2,
+    "alias": "champion",
+    "run_id": "50035becc13342a4a699dc2b0689ecc7",
+    "uri": "models:/course-shop-llm-agent@champion"
+  }
+}

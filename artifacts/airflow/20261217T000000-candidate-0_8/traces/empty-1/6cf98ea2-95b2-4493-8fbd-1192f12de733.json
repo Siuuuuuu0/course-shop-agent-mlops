@@ -1,0 +1,18 @@
+{
+  "request_id": "6cf98ea2-95b2-4493-8fbd-1192f12de733",
+  "mode": "candidate",
+  "events": [],
+  "result": {
+    "request_id": "6cf98ea2-95b2-4493-8fbd-1192f12de733",
+    "intent": "invalid_input",
+    "confidence": 1.0,
+    "status": "invalid",
+    "model_version": "candidate-v1",
+    "latency_ms": 0.072,
+    "steps": 0,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

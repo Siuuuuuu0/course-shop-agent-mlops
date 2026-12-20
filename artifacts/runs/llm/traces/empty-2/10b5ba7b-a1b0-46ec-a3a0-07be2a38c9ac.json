@@ -1,0 +1,19 @@
+{
+  "request_id": "10b5ba7b-a1b0-46ec-a3a0-07be2a38c9ac",
+  "model_version": "qwen3.6-27b",
+  "input_chars": 0,
+  "events": [],
+  "result": {
+    "request_id": "10b5ba7b-a1b0-46ec-a3a0-07be2a38c9ac",
+    "intent": "invalid_input",
+    "confidence": 0.0,
+    "status": "invalid",
+    "model_version": "qwen3.6-27b",
+    "latency_ms": 0.049,
+    "steps": 0,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

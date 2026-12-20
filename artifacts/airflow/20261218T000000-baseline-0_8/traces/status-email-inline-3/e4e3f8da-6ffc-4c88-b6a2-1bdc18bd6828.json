@@ -1,0 +1,24 @@
+{
+  "request_id": "e4e3f8da-6ffc-4c88-b6a2-1bdc18bd6828",
+  "mode": "baseline",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "baseline"
+    }
+  ],
+  "result": {
+    "request_id": "e4e3f8da-6ffc-4c88-b6a2-1bdc18bd6828",
+    "intent": "fallback",
+    "confidence": 0.35,
+    "status": "unsupported",
+    "model_version": "baseline-v1",
+    "latency_ms": 0.13,
+    "steps": 1,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

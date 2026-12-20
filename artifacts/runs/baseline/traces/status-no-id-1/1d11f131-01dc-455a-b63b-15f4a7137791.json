@@ -1,0 +1,24 @@
+{
+  "request_id": "1d11f131-01dc-455a-b63b-15f4a7137791",
+  "mode": "baseline",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "baseline"
+    }
+  ],
+  "result": {
+    "request_id": "1d11f131-01dc-455a-b63b-15f4a7137791",
+    "intent": "order_status",
+    "confidence": 0.6,
+    "status": "needs_order_id",
+    "model_version": "baseline-v1",
+    "latency_ms": 0.106,
+    "steps": 1,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

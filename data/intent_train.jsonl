@@ -1,0 +1,31 @@
+{"text":"Какой статус у моего заказа A-102?","intent":"order_status"}
+{"text":"Проверь заказ A-111","intent":"order_status"}
+{"text":"Где сейчас заказ A-156","intent":"order_status"}
+{"text":"Что с моей покупкой A-107","intent":"order_status"}
+{"text":"Покажи состояние заказа A-110","intent":"order_status"}
+{"text":"Найди сведения о заказе A-112","intent":"order_status"}
+{"text":"Покажи мои заказы","intent":"list_orders"}
+{"text":"Какие у меня есть покупки","intent":"list_orders"}
+{"text":"Список моих заказов","intent":"list_orders"}
+{"text":"Что я покупал в магазине","intent":"list_orders"}
+{"text":"Хочу оформить возврат по A-102","intent":"refund"}
+{"text":"Можно вернуть деньги за A-107","intent":"refund"}
+{"text":"Отмените покупку A-111 и верните оплату","intent":"refund"}
+{"text":"Положен ли мне возврат A-106","intent":"refund"}
+{"text":"Верните оплату за заказ A-109","intent":"refund"}
+{"text":"Могу получить сертификат A-105","intent":"certificate"}
+{"text":"Выдайте сертификат по A-110","intent":"certificate"}
+{"text":"Когда будет сертификат за курс A-202","intent":"certificate"}
+{"text":"Доступен ли диплом по заказу A-106","intent":"certificate"}
+{"text":"Расскажите про курс LLM-инженерия","intent":"course_info"}
+{"text":"Когда начинается Продвинутый Python","intent":"course_info"}
+{"text":"Сколько стоит курс по SQL","intent":"course_info"}
+{"text":"Какая программа курса Разработка ИИ-агентов","intent":"course_info"}
+{"text":"Какие правила возврата","intent":"course_info"}
+{"text":"Сколько ждать деньги после возврата","intent":"course_info"}
+{"text":"Какие требования у курса по LLM","intent":"course_info"}
+{"text":"Какая сегодня погода","intent":"fallback"}
+{"text":"Напиши стихотворение","intent":"fallback"}
+{"text":"Помоги выбрать ноутбук","intent":"fallback"}
+{"text":"Кто выиграл матч","intent":"fallback"}
+

@@ -1,0 +1,24 @@
+{
+  "request_id": "12668d56-7f26-41b5-8b18-0b37c6d5a3e2",
+  "mode": "candidate",
+  "events": [
+    {
+      "step": 1,
+      "kind": "classifier",
+      "name": "candidate"
+    }
+  ],
+  "result": {
+    "request_id": "12668d56-7f26-41b5-8b18-0b37c6d5a3e2",
+    "intent": "fallback",
+    "confidence": 0.6054,
+    "status": "unsupported",
+    "model_version": "candidate-v1",
+    "latency_ms": 0.243,
+    "steps": 1,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}

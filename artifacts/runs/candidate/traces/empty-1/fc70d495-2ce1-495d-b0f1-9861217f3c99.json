@@ -1,0 +1,18 @@
+{
+  "request_id": "fc70d495-2ce1-495d-b0f1-9861217f3c99",
+  "mode": "candidate",
+  "events": [],
+  "result": {
+    "request_id": "fc70d495-2ce1-495d-b0f1-9861217f3c99",
+    "intent": "invalid_input",
+    "confidence": 1.0,
+    "status": "invalid",
+    "model_version": "candidate-v1",
+    "latency_ms": 0.044,
+    "steps": 0,
+    "source": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": []
+  }
+}
